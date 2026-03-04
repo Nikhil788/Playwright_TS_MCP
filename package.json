@@ -1,0 +1,20 @@
+{
+  "name": "ai_powered_playwright_mcp_automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cd jupiter-toys/e2e && npm run test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "playwright-mcp": "^0.0.13",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}

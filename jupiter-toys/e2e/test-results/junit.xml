@@ -1,0 +1,16 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="27.313015000000597">
+<testsuite name="saucedemo.spec.ts" timestamp="2026-01-19T07:08:04.245Z" hostname="chromium" tests="6" failures="0" skipped="0" time="21.919" errors="0">
+<testcase name="Sauce Demo - Full E2E Flow › successful login with valid credentials" classname="saucedemo.spec.ts" time="3.515">
+</testcase>
+<testcase name="Sauce Demo - Full E2E Flow › login fails with invalid credentials" classname="saucedemo.spec.ts" time="5.066">
+</testcase>
+<testcase name="Sauce Demo - Full E2E Flow › add item to cart and verify badge count" classname="saucedemo.spec.ts" time="3.124">
+</testcase>
+<testcase name="Sauce Demo - Full E2E Flow › add multiple items and view cart" classname="saucedemo.spec.ts" time="3.168">
+</testcase>
+<testcase name="Sauce Demo - Full E2E Flow › complete full checkout flow" classname="saucedemo.spec.ts" time="3.572">
+</testcase>
+<testcase name="Sauce Demo - Full E2E Flow › remove item from cart" classname="saucedemo.spec.ts" time="3.474">
+</testcase>
+</testsuite>
+</testsuites>
